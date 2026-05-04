@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Workshop FormBuilder2</title>
+  </head>
+  <body>
+    <a href="index3.html">NEXT</a>
+    <br>
+    <form action="signupform">
+      <h1>ข้อมูลผู้เรียน</h1>
+      <label for="fullname">ชื่อผู้ใช้</label>
+      <input
+        type="text"
+        id="fullname"
+        name="fullname"
+        placeholder="เช่น zern_dev"
+      />
+      <label for="learning">สายการเรียน</label>
+      <select name="learning" id="">
+        <option value="">เลือกสายการเรียน</option>
+        <option value="Frontend">Frontend</option>
+        <option value="Backend">Backend</option>
+        <option value="fullstack">fullstack</option>
+      </select>
+      <button type="submit">ส่งข้อมูล</button>
+      <label for="intro">แนะนำตัว</label>
+      <textarea
+        id="intro"
+        name="intro"
+        placeholder="บอกเป้าหมายการเรียนของคุณ"
+      ></textarea>
+      <button type="submit">บันทึกโปรไฟล์</ิ>
+    </form>
+  </body>
+</html>
